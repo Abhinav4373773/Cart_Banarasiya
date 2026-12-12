@@ -184,10 +184,12 @@
 }
 
 .productCard{
-  border: 1px solid white;
+  background-color: whitesmoke;
+  border: 2px solid blue;
   height: fit-content;
   width: fit-content;
   padding: 16px;
+  border-radius: 8px;
 }
 
 .form{
@@ -198,4 +200,20 @@
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
+}
+
+.productImage{
+  border-radius: 8px;
+}
+
+.detailWrapper{
+  text-align: left;
+  justify-content: center;
+}
+.productWrapper{
+  display: flex;
+}
+.productImage{
+  min-height: 60%;
+  min-width: 56%;
 }

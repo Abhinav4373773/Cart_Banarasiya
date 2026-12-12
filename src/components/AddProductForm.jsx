@@ -48,23 +48,23 @@ export const AddProductForm = () => {
           <div className='form'>
               <label>
                 ProductName: 
-                <input type="text" name='productName' value={formdata.productName} onChange={handleFormDataChange} />
+                <input type="text" placeholder='Enter Product Name' name='productName' value={formdata.productName} onChange={handleFormDataChange} />
               </label>
               <label>
                 Product Description:
-                <input type="text" name='productDescription' value={formdata.productDescription} onChange={handleFormDataChange} />
+                <input type="text" placeholder='Enter Product Description' name='productDescription' value={formdata.productDescription} onChange={handleFormDataChange} />
               </label>
               <label>
                 Product Category:
-                <input type="text" name='productCategory' value={formdata.productCategory} onChange={handleFormDataChange} />
+                <input type="text" placeholder='Enter Product Category' name='productCategory' value={formdata.productCategory} onChange={handleFormDataChange} />
               </label>
               <label>
                 Product Brand: 
-                <input type="text" name='productBrand' value={formdata.productBrand} onChange={handleFormDataChange} />
+                <input type="text" placeholder='Enter Product Brand' name='productBrand' value={formdata.productBrand} onChange={handleFormDataChange} />
               </label>
               <label>
                 Product Price:
-                <input type="number" name='productPrice' value={formdata.productPrice} onChange={handleFormDataChange} />
+                <input type="number" placeholder='0' name='productPrice' value={formdata.productPrice} onChange={handleFormDataChange} />
               </label>
               <label>
                 Product Available: 
@@ -76,7 +76,7 @@ export const AddProductForm = () => {
               </label>
               <label>
                 Product Quantity:
-                <input type="number" name='quantity' value={formdata.quantity} onChange={handleFormDataChange} />
+                <input type="number" placeholder='0' name='quantity' value={formdata.quantity} onChange={handleFormDataChange} />
               </label>
           </div>
           <button onClick={handleFromSubmit}>Submit</button>

@@ -9,6 +9,7 @@ import { Home } from './components/Home'
 import { AddProductForm } from './components/AddProductForm'
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
+import { ProductDetailPage } from './components/ProductDetailPage'
 
 function App() {
   const [data, setData] = useState([]);
@@ -36,6 +37,7 @@ function App() {
       <Routes>
         <Route path='/' element={<Home data={data} setData={setData} addProduct={handleProductAdd}/>}/>
         <Route path='/AddProductFrom' element={<AddProductForm/>}/>
+        <Route path='/product/:id' element={<ProductDetailPage/>}/>
       </Routes>
       <ToastContainer
         position='top-right'
